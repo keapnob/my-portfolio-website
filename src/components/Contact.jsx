@@ -4,8 +4,8 @@ import '../styles/Contact.css'
 export default function Contact() {
   const socialLinks = [
     { name: 'GitHub', icon: '🔗', url: 'https://github.com/keapnob' },
-    { name: 'Email', icon: '✉️', url: 'mailto:naipeak129@gmail.com' },
-    { name: 'Phone', icon: '📱', url: 'tel:+66826416525' }
+    { name: 'naipeak129@gmail.com', icon: '✉️', url: 'mailto:naipeak129@gmail.com' },
+    { name: '+66826416525', icon: '📱', url: 'tel:+66826416525' }
   ]
 
   return (
@@ -36,11 +36,16 @@ export default function Contact() {
             ))}
           </div>
 
-          <div className="email-section">
-            <p>Let's collaborate on your next data pipeline project:</p>
-            <a href="mailto:naipeak129@gmail.com" className="email-button">
-              naipeak129@gmail.com
-            </a>
+          <div className="call-to-action-section">
+            <p>Let's collaborate on your next project:</p>
+            <div className="action-buttons">
+              <a href="mailto:naipeak129@gmail.com" className="email-button">
+                📧 naipeak129@gmail.com
+              </a>
+              <a href="tel:+66826416525" className="phone-button">
+                📱 +66826416525
+              </a>
+            </div>
           </div>
         </div>
       </div>

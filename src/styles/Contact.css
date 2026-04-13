@@ -63,8 +63,8 @@
   color: var(--text-primary);
 }
 
-/* Email Section */
-.email-section {
+/* Call to Action Section */
+.call-to-action-section {
   text-align: center;
   padding: 40px;
   background-color: var(--bg-secondary);
@@ -73,27 +73,37 @@
   transition: var(--transition);
 }
 
-.email-section:hover {
+.call-to-action-section:hover {
   border-color: var(--accent-primary);
   box-shadow: 0 10px 30px rgba(99, 102, 241, 0.15);
 }
 
-.email-section p {
-  margin-bottom: 16px;
+.call-to-action-section p {
+  margin-bottom: 24px;
   color: var(--text-secondary);
 }
 
-.email-button {
-  display: inline-block;
+.action-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.email-button, .phone-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   padding: 14px 32px;
   background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
   color: white;
   border-radius: 8px;
   font-weight: 600;
   transition: var(--transition);
+  text-decoration: none;
 }
 
-.email-button:hover {
+.email-button:hover, .phone-button:hover {
   transform: translateY(-3px);
   box-shadow: 0 10px 30px rgba(99, 102, 241, 0.4);
 }
@@ -113,7 +123,7 @@
     padding: 16px;
   }
 
-  .email-section {
+  .call-to-action-section {
     padding: 30px;
   }
 }
@@ -127,7 +137,7 @@
     grid-template-columns: 1fr;
   }
 
-  .email-section {
+  .call-to-action-section {
     padding: 20px;
   }
 }
