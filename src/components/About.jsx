@@ -58,10 +58,11 @@ export default function About() {
         <h3>Experience Highlights</h3>
         <div className="experience-item">
           <div className="experience-title">
-            <h4>Data Engineer (Outsourced)</h4>
+            <h4>Data Engineer (Outsourced  Project)</h4>
             <span className="experience-date">10/2025 - 01/2026</span>
           </div>
-          <p><strong>Inteltion | Bangkok</strong> - Engineered enterprise data migration pipelines using Python, GitHub Actions, and Azure Databricks. Automated CI/CD workflows and managed end-to-end deployment orchestration.</p>
+          <p><strong>Vkraftech  | Bangkok</strong> - • Executed end-to-end data migration from Parquet inputs to Azure Databricks using metadata-driven frameworks and GitHub Actions CI/CD workflows.
+• Monitored ingestion jobs, performed control-count data reconciliation, and maintained technical documentation for successful UAT sign-off.</p>
         </div>
         <div className="experience-item">
           <div className="experience-title">
